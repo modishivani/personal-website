@@ -47,16 +47,8 @@ header {
     justify-content: flex-end; 
 }
 
-.fixed-contacts {
-    position: absolute;
-    top: 18px;
-    right: 40px; 
-    display: flex;
-    gap: 12px;
-    z-index: 30;
-}
-
-.fixed-contacts .contact-links {
+.header-left .contact-links {
+    margin-top: 18px;
     display: flex;
     gap: 12px;
 }
@@ -148,7 +140,7 @@ h1 {
 .section-divider {
     height: 2px;
     background: linear-gradient(to right, #7ba162, #2D5016);
-    margin: 12px auto 24px auto;
+    margin: 24px auto 24px auto;
 }
 
 section {
@@ -409,10 +401,9 @@ h2 {
 }
 
 @media (max-width: 420px) {
-    .fixed-contacts {
-        position: static;
+    .header-left .contact-links {
         justify-content: center;
-        margin-bottom: 4px;
+        margin-bottom: 8px;
     }
 }
 
